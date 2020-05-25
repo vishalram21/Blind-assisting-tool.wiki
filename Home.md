@@ -1,42 +1,32 @@
 
 # Code to convert alphabet to morse code
-` #include<stdio.h>
+`
+#include<stdio.h>
 #include<string.h>
 #define delay 10
 void high()
 {
     printf("\nHIGH\t");
 }
-
 void low()
 {
     printf("\nLOW\t");
-
 }
-
 void space()
 {
     printf("\nSPACE\t");
 }
-
-
 void main()
 {
     char ch[100],b;
-
     int count=0;
     int l,i;
     scanf("%s",&ch);
 printf("%s",ch);
 l=strlen(ch);
-
 for(i=0;i<l;i++)
 {
     b=ch[i];
-
-
-
-
     switch(b)
       {
         case 'a':
@@ -251,12 +241,9 @@ for(i=0;i<l;i++)
           space();
           break;
         }
-
         default : printf("ERROR");
             break;
-
       }
-
 }
 }
  `
