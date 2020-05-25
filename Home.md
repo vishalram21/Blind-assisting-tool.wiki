@@ -1,47 +1,45 @@
 
 # Code to convert alphabet to morse code
 `
-#include<stdio.h>
+#include<stdio.h> <br>
+#include<string.h> <br>
+#define delay 10 <br>
 
-#include<string.h>
-
-#define delay 10
-
-void high()
-{
-    printf("\nHIGH\t");
-}
-void low()
-{
-    printf("\nLOW\t");
-}
-void space()
-{
-    printf("\nSPACE\t");
-}
-void main()
-{
+void high() <br>
+{ <br>
+    printf("\nHIGH\t");<br>
+} <br>
+void low() <br>
+{ <br>
+    printf("\nLOW\t"); <br>
+} <br>
+void space() <br>
+{ <br>
+    printf("\nSPACE\t"); <br>
+} <br>
+void main() <br>
+{ <br>
     char ch[100],b;
     int count=0;
     int l,i;
 
     scanf("%s",&ch);
-printf("%s",ch);
-l=strlen(ch);
+    printf("%s",ch);
+    l=strlen(ch);
 
-for(i=0;i<l;i++)
-{
+for(i=0;i<l;i++) <br>
+{ <br>
     b=ch[i];
     switch(b)
       {
-        case 'a':
+        case 'a': <br>
         {
           low();
           high();
           space();
           break;
-        }
-        case 'b':
+        } <br>
+        case 'b': <br>
         {
           high();
           low();
@@ -49,206 +47,206 @@ for(i=0;i<l;i++)
           low();
           space();
           break;
-        }
-         case 'c':
-        {
+        } <br>
+         case 'c': <br>
+        { <br>
           high();
           low();
           high();
           low();
           space();
           break;
-        }
-         case 'd':
-        {
+        } <br>
+         case 'd': <br>
+        { <br>
           high();
           low();
           low();
           space();
           break;
-        }
+        } <br>
          case 'e':
-        {
+        { <br>
           low();
           space();
           break;
-        }
-         case 'f':
-        {
+        } <br>
+         case 'f': <br>
+        { <br>
           low();
           low();
           high();
           low();
           space();
           break;
-        }
-         case 'g':
-        {
+        } <br>
+         case 'g': <br>
+        { <br>
           high();
           high();
           low();
           space();
           break;
-        }
-         case 'h':
-        {
+        } <br>
+         case 'h': <br>
+        { <br>
           low();
           low();
           low();
           low();
           space();
           break;
-        }
-         case 'i':
-        {
+        } <br>
+         case 'i': <br>
+        { <br>
           low();
           low();
           space();
           break;
-        }
+        } <br>
          case 'j':
-        {
+        { <br>
           low();
           high();
           high();
           high();
           space();
           break;
-        }
-         case 'k':
-        {
+        } <br>
+         case 'k': <br>
+        { <br>
           high();
           low();
           high();
           space();
           break;
-        }
-         case 'l':
-        {
+        } <br>
+         case 'l': <br>
+        { <br>
           low();
           high();
           low();
           low();
           space();
           break;
-        }
-         case 'm':
-        {
+        } <br>
+         case 'm': <br>
+        { <br>
           high();
           high();
           space();
           break;
-        }
-         case 'n':
-        {
+        } <br>
+         case 'n': <br>
+        { <br>
           high();
           low();
           space();
           break;
-        }
-         case 'o':
-        {
+        } <br>
+         case 'o': <br>
+        { <br>
           high();
           high();
           high();
           space();
           break;
-        }
-         case 'p':
-        {
+        } <br>
+         case 'p': <br>
+        { <br>
           low();
           high();
           high();
           low();
           space();
           break;
-        }
-         case 'q':
-        {
+        } <br>
+         case 'q': <br>
+        { <br>
           high();
           high();
           low();
           high();
           space();
           break;
-        }
-         case 'r':
-        {
+        } <br>
+         case 'r': <br>
+        { <br>
           low();
           high();
           low();
           space();
           break;
-        }
-         case 's':
-        {
+        } <br>
+         case 's': <br>
+        { <br>
           low();
           low();
           low();
           space();
           break;
-        }
-         case 't':
-        {
+        } <br>
+         case 't': <br>
+        { <br>
           high();
           space();
           break;
-        }
-         case 'u':
-        {
-          low();
-          low();
-          high();
-          space();
-          break;
-        }
-         case 'v':
-        {
-          low();
+        } <br>
+         case 'u': <br>
+        { <br>
           low();
           low();
           high();
           space();
           break;
-        }
-         case 'w':
-        {
+        } <br>
+         case 'v': <br>
+        { <br>
           low();
-          high();
-          high();
-          space();
-          break;
-        }
-         case 'x':
-        {
-          high();
           low();
           low();
           high();
           space();
           break;
-        }
-         case 'y':
-        {
+        } <br>
+         case 'w': <br>
+        { <br>
+          low();
+          high();
+          high();
+          space();
+          break;
+        } <br>
+         case 'x': <br>
+        { <br>
+          high();
+          low();
+          low();
+          high();
+          space();
+          break;
+        } <br>
+         case 'y':  <br>
+        { <br>
           high();
           low();
           high();
           high();
           space();
           break;
-        }
-         case 'z':
-        {
+        } <br>
+         case 'z': <br>
+        { <br>
           high();
           high();
           low();
           low();
           space();
           break;
-        }
-        default : printf("ERROR");
+        } <br>
+        default : printf("ERROR"); <br>
             break;
-      }
-}
-}
+      } <br>
+} <br>
+} <br>
  `
